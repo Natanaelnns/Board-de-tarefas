@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio - Board de tarefas DNC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <main>
+        <h1>Board de tarefas</h1>
+        <section id="section-todo-form">
+            <form id="todo-form">
+                <div id="todo-form-div">
+                    <input 
+                    type="text" 
+                    name="name-da-tarefa" 
+                    id="id-nome-da-tarefa"
+                    class="input-nome-da-tarefa"
+                    placeholder="Nome da tarefa"
+                    aria-label="Nome da tarefa"/>
+                    <input 
+                    type="text" 
+                    name="name-etiqueta" 
+                    id="id-etiqueta"
+                    placeholder="Etiqueta"
+                    aria-label="Etiqueta"/>
+                    <button id="adicionar-tarefa" type="submit" name="adicionar-tarefa" class="adicionar-tarefa">+</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="lista-das-tarefas">
+        </section>
+        <hr>
+        <footer>
+
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
